@@ -2,7 +2,7 @@
 
 I know enterprise software from two angles: running it, and helping people choose and use it. I have 11+ years in IT, the last four supporting a GxP pharmaceutical manufacturing site, plus eight years of part-time, face-to-face sales at motorcycle shows.
 
-I'm based in Thousand Oaks, CA, and speak English and Spanish.
+I'm based in California and speak English and Spanish.
 
 ## Systems work
 
